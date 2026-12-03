@@ -12,7 +12,7 @@ const tempEvent = {
         _id: '123',
         name: 'Victor'
     }
-}
+};
 
 export const calendarSlice = createSlice({
     name: 'calendar',
